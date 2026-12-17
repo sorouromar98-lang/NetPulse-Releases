@@ -1,0 +1,25 @@
+NetPulse Proprietary End-User License Agreement
+
+Copyright (c) 2026 NetPulse (sorouromar98-lang). All rights reserved.
+
+1. Grant of License:
+   You are granted a free, non-exclusive, non-transferable license to download,
+   install, and use the compiled NetPulse binary distribution solely for
+   personal or internal business network monitoring and control on Microsoft Windows.
+
+2. Restrictions:
+   You may NOT:
+   - Decompile, disassemble, reverse engineer, or attempt to derive the source
+     code or internal algorithms of any NetPulse executable or library, except
+     to the extent expressly permitted by applicable mandatory law.
+   - Modify, adapt, tamper with, or redistribute modified versions of NetPulse.
+   - Sell, rent, lease, sublicense, or repackage NetPulse as your own product.
+
+3. Privacy & Local Operation:
+   NetPulse operates 100% locally on your Windows device and does not collect,
+   transmit, or sell user data or telemetry.
+
+4. Disclaimer of Warranty:
+   THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+   OTHER LIABILITY ARISING FROM THE USE OF THIS SOFTWARE.
